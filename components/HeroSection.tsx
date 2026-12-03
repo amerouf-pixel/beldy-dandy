@@ -25,56 +25,6 @@ export default function HeroSection() {
         </video>
         {/* Dark overlay for readability */}
         <div className="absolute inset-0 bg-black/40" />
-
-        {/* Motif arabesque / zellige marocain doré */}
-        <svg
-          className="absolute inset-0 w-full h-full pointer-events-none opacity-20"
-          xmlns="http://www.w3.org/2000/svg"
-        >
-          <defs>
-            <pattern
-              id="moroccan-arabesque"
-              width="80"
-              height="80"
-              patternUnits="userSpaceOnUse"
-            >
-              {/* Courbes arabesques entrelacées */}
-              <path
-                d="M 40 0 Q 52 28 80 40 Q 52 52 40 80 Q 28 52 0 40 Q 28 28 40 0 Z"
-                fill="none"
-                stroke="#C9A84C"
-                strokeWidth="0.9"
-              />
-              {/* Étoile marocaine à 8 branches (Rub el Hizb) */}
-              <rect
-                x="28"
-                y="28"
-                width="24"
-                height="24"
-                fill="none"
-                stroke="#C9A84C"
-                strokeWidth="0.8"
-              />
-              <rect
-                x="28"
-                y="28"
-                width="24"
-                height="24"
-                transform="rotate(45 40 40)"
-                fill="none"
-                stroke="#C9A84C"
-                strokeWidth="0.8"
-              />
-              {/* Point doré central et coins */}
-              <circle cx="40" cy="40" r="2" fill="#C9A84C" />
-              <circle cx="0" cy="0" r="2" fill="#C9A84C" />
-              <circle cx="80" cy="0" r="2" fill="#C9A84C" />
-              <circle cx="0" cy="80" r="2" fill="#C9A84C" />
-              <circle cx="80" cy="80" r="2" fill="#C9A84C" />
-            </pattern>
-          </defs>
-          <rect width="100%" height="100%" fill="url(#moroccan-arabesque)" />
-        </svg>
       </div>
 
       {/* Hero content */}
