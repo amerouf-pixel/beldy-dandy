@@ -1,5 +1,6 @@
-"use client";
+﻿"use client";
 import Logo from "./Logo";
+import GreenScreenVideo from "./GreenScreenVideo";
 
 export default function HeroSection() {
   const handleScroll = () => {
@@ -81,6 +82,11 @@ export default function HeroSection() {
         >
           Commander maintenant
         </button>
+      </div>
+
+      {/* Pot vidéo transparent à droite */}
+      <div className="hidden md:block absolute right-8 lg:right-16 top-1/2 -translate-y-1/2 z-10 w-64 lg:w-80 pointer-events-none">
+        <GreenScreenVideo className="drop-shadow-2xl float-anim" />
       </div>
 
       {/* Scroll indicator */}
