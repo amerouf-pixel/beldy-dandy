@@ -1,4 +1,4 @@
-"use client";
+﻿"use client";
 import { useEffect, useRef } from "react";
 import Logo from "./Logo";
 
@@ -23,7 +23,7 @@ export default function CommandeSection() {
   }, []);
 
   const whatsappUrl =
-    "https://wa.me/?text=Bonjour%2C%20je%20souhaite%20commander%20du%20savon%20Beldi%20B%27eldy%20D%27andy%20%F0%9F%8C%BF";
+    "https://wa.me/212672233446?text=Bonjour%2C%20je%20souhaite%20commander%20du%20savon%20Beldi%20B%27eldy%20D%27andy%20%F0%9F%8C%BF";
 
   const infos = [
     { label: "Poids", value: "1 kg" },
@@ -175,3 +175,4 @@ export default function CommandeSection() {
     </section>
   );
 }
+
