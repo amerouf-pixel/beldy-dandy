@@ -7,6 +7,9 @@ export default function HeroSection() {
     document.getElementById("pot")?.scrollIntoView({ behavior: "smooth" });
   };
 
+  const devisWhatsappUrl =
+    "https://wa.me/212672233446?text=Bonjour%2C%20je%20souhaite%20demander%20un%20devis%20pour%20du%20savon%20Beldi%20B%27eldy%20D%27andy.";
+
   return (
     <section
       className="relative h-screen flex items-center justify-center overflow-hidden"
@@ -82,6 +85,21 @@ export default function HeroSection() {
         >
           Commander maintenant
         </button>
+
+        {/* Bouton discret : Demander un devis */}
+        <a
+          href={devisWhatsappUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 font-lato font-light tracking-[0.2em] uppercase text-xs px-6 py-2.5 border transition-all duration-300 hover:opacity-100 opacity-80"
+          style={{
+            borderColor: "rgba(245,236,215,0.35)",
+            color: "#F5ECD7",
+            backgroundColor: "rgba(0,0,0,0.2)",
+          }}
+        >
+          Demander un devis
+        </a>
       </div>
 
       {/* Pot vidéo transparent à droite */}
